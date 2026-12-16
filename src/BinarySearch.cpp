@@ -1,4 +1,4 @@
-#include "../include/BinarySearch.h"
+#include "Binarysearch.h"
 
 SearchResult BinarySearch::binaryRecursive(vector<Song>& data, string keyword,
 int left, int right, int comparisons){
@@ -24,6 +24,6 @@ SearchResult BinarySearch::search(vector<Song>& data, string keyword) {
     if (data.empty()) {
         return {-1, 0};
     }
-    
+
     return binaryRecursive(data, keyword, 0, data.size() - 1, 0);
 }

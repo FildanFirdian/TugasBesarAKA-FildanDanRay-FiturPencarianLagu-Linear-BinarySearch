@@ -1,4 +1,4 @@
-#include "../include/LinearSearch.h"
+#include "LinearSearch.h"
 
 SearchResult LinearSearch::search(
     vector<Song>& data,

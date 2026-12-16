@@ -3,11 +3,13 @@
 #include <algorithm>
 #include <limits>
 
-#include "../include/Song.h"
-#include "../include/Dataset.h"
-#include "../include/SearchStrategy.h"
-#include "../include/LinearSearch.h"
-#include "../include/BinarySearch.h"
+#include "Song.h"
+#include "Dataset.h"
+#include "SearchStrategy.h"
+#include "LinearSearch.h"
+#include "BinarySearch.h"
+#include "Benchmark.h"
+#include "Mergesort.h"
 
 using namespace std;
 
@@ -16,7 +18,7 @@ int main() {
     vector<Song> data;
     string errorMessage;
 
-    if (!loadDataset("dataset/spotify_tracks.csv", data, errorMessage)) {
+    if (!loadDataset("dataset/dataset.csv", data, errorMessage)) {
         cout << "Gagal membaca dataset!" << endl;
         cout << errorMessage << endl;
         return 1;
@@ -36,27 +38,31 @@ int main() {
 
     cout << "\n1. Linear Search" << endl;
     cout << "2. Binary Search" << endl;
+    cout << "3. Jalankan Benchmark" << endl;
 
-    cout << "\nPilih algoritma: ";
+    cout << "\nPilihan: ";
     cin >> pilihan;
 
-    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    cin.ignore(numeric_limits<streamsize>::max(),'\n');
+
+    if (pilihan == 3) {
+        runBenchmark(data);
+        return 0;
+    }
+
+    if (pilihan != 1 && pilihan != 2) {
+        cout << "Pilihan tidak valid!" << endl;
+        return 0;
+    }
 
     cout << "Masukkan judul lagu: ";
     getline(cin, keyword);
 
     if (pilihan == 1) {
         strategy = &linear;
-    }else if (pilihan == 2){
-        sort(data.begin(), data.end(),
-            [](Song a, Song b) {
-                return a.track_name < b.track_name;
-            }
-        );
-        strategy = &binary;
     }else {
-        cout << "Pilihan tidak valid!" << endl;
-        return 0;
+        mergeSort(data);
+        strategy = &binary;
     }
 
     SearchResult result = strategy->search(data, keyword);
