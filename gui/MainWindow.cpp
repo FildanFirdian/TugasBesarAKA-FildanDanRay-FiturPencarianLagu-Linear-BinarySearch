@@ -168,7 +168,7 @@ QLabel *makeMutedLabel(const QString &text) {
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent) {
-    setWindowTitle("Spotify Track Search | Algorithm Lab");
+    setWindowTitle("Pencarian Lagu");
     resize(1180, 820);
     setMinimumSize(980, 700);
 
@@ -185,7 +185,7 @@ void MainWindow::buildUi() {
 
     auto *header = new QHBoxLayout();
     auto *titleBox = new QVBoxLayout();
-    auto *title = new QLabel("Spotify Track Search");
+    auto *title = new QLabel("Pencarian Lagu");
     title->setObjectName("pageTitle");
     auto *subtitle = makeMutedLabel(
         "Perbandingan Linear Search dan Binary Search pada dataset Spotify"
@@ -231,7 +231,7 @@ void MainWindow::buildUi() {
     algorithmCombo_->addItem("Binary Search (Rekursif)");
     searchForm->addWidget(algorithmCombo_, 0, 1, 1, 2);
 
-    searchForm->addWidget(makeMutedLabel("Judul lagu / track_name"), 1, 0);
+    searchForm->addWidget(makeMutedLabel("Judul lagu"), 1, 0);
     keywordInput_ = new QLineEdit();
     keywordInput_->setPlaceholderText("Contoh: Blinding Lights");
     searchForm->addWidget(keywordInput_, 1, 1, 1, 2);
@@ -370,7 +370,7 @@ void MainWindow::applyStyle() {
         QMainWindow, QWidget {
             background: #f4f6fa;
             color: #192333;
-            font-family: "Segoe UI";
+            font-family: "Montserrat";
             font-size: 10pt;
         }
         QLabel, QCheckBox {
@@ -392,7 +392,7 @@ void MainWindow::applyStyle() {
             letter-spacing: 1px;
         }
         QLabel#datasetStatus {
-            color: #176b45;
+            color: #1d4ed8;
             font-weight: 600;
         }
         QFrame#statusCard, QGroupBox {
@@ -419,7 +419,7 @@ void MainWindow::applyStyle() {
             min-height: 20px;
         }
         QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
-            border: 1px solid #25865b;
+            border: 1px solid #2563eb;
         }
         QPushButton {
             border: 0;
@@ -428,24 +428,24 @@ void MainWindow::applyStyle() {
             font-weight: 600;
         }
         QPushButton#primaryButton {
-            background: #16834f;
+            background: #2563eb;
             color: white;
         }
         QPushButton#primaryButton:hover {
-            background: #116b40;
+            background: #1d4ed8;
         }
         QPushButton#secondaryButton {
-            background: #e8f3ed;
-            color: #176b45;
-            border: 1px solid #c9e4d4;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
         }
         QPushButton#secondaryButton:hover {
-            background: #dceee4;
+            background: #dbeafe;
         }
         QLabel#resultTitle {
             font-size: 14pt;
             font-weight: 700;
-            color: #176b45;
+            color: #1d4ed8;
         }
         QLabel#resultDetails {
             background: #f8fafc;
@@ -469,7 +469,7 @@ void MainWindow::applyStyle() {
         }
         QTabBar::tab:selected {
             background: #ffffff;
-            color: #176b45;
+            color: #1d4ed8;
             font-weight: 700;
         }
         QTableWidget {
@@ -809,9 +809,9 @@ void MainWindow::saveBenchmarkCsv() {
         return;
     }
 
-    file << "dataset_size,algorithm,scenario,target_count,"
-         << "avg_comparisons,sorting_time_us,search_time_us,"
-         << "sort_plus_one_search_us\n";
+    file << "dataset size,algorithm,scenario,target count,"
+         << "avg comparisons,sorting time us,search time us,"
+         << "sort plus one search us\n";
 
     file << fixed << setprecision(4);
     for (const UiBenchmarkRow &row : benchmarkRows_) {

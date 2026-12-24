@@ -126,7 +126,7 @@ void RuntimeChart::paintEvent(QPaintEvent *event) {
     }
 
     const QColor linearColor("#2563eb");
-    const QColor binaryColor("#16a36a");
+    const QColor binaryColor("#0ea5e9");
 
     painter.setPen(QPen(linearColor, 2.5));
     painter.drawPolyline(linearLine);

@@ -83,8 +83,8 @@ clean: CMakeFiles/SpotifyTrackSearchGUI_autogen.dir/clean
 # Target rules for target CMakeFiles/SpotifyTrackSearchGUI.dir
 
 # All Build rule for target.
-CMakeFiles/SpotifyTrackSearchGUI.dir/all: CMakeFiles/SpotifyTrackSearchGUI_autogen_timestamp_deps.dir/all
 CMakeFiles/SpotifyTrackSearchGUI.dir/all: CMakeFiles/SpotifyTrackSearchGUI_autogen.dir/all
+CMakeFiles/SpotifyTrackSearchGUI.dir/all: CMakeFiles/SpotifyTrackSearchGUI_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\SpotifyTrackSearchGUI.dir\build.make CMakeFiles/SpotifyTrackSearchGUI.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\SpotifyTrackSearchGUI.dir\build.make CMakeFiles/SpotifyTrackSearchGUI.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Nameru\Documents\KULIAH\PELAJARAN\SEMESTER 3\Tubes-AKA\TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch\build\CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9 "Built target SpotifyTrackSearchGUI"

@@ -710,7 +710,7 @@ bool saveSVG(
     svg << "'/>";
 
     // Garis Binary Search
-    svg << "<polyline fill='none' stroke='#16a34a' "
+    svg << "<polyline fill='none' stroke='#0ea5e9' "
         << "stroke-width='3' points='";
 
     for (size_t i = 0; i < sizes.size(); i++) {
@@ -728,7 +728,7 @@ bool saveSVG(
 
         svg << "<circle cx='" << xPosition(i)
             << "' cy='" << yPosition(binaryTimes[i])
-            << "' r='5' fill='#16a34a'/>";
+            << "' r='5' fill='#0ea5e9'/>";
 
         svg << "<text x='" << xPosition(i)
             << "' y='" << top + plotHeight + 23
@@ -745,7 +745,7 @@ bool saveSVG(
         << "font-family='Arial'>Linear Search</text>";
 
     svg << "<line x1='505' y1='65' x2='535' y2='65' "
-        << "stroke='#16a34a' stroke-width='3'/>";
+        << "stroke='#0ea5e9' stroke-width='3'/>";
 
     svg << "<text x='543' y='70' font-size='13' "
         << "font-family='Arial'>Binary Search</text>";

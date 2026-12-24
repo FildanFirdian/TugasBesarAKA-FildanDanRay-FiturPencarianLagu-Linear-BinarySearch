@@ -4,7 +4,7 @@
 
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
-    QApplication::setApplicationName("Spotify Track Search");
+    QApplication::setApplicationName("Pencarian Lagu");
     QApplication::setOrganizationName("SpotifySearchProject");
 
     MainWindow window;
