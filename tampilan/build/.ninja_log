@@ -1,14 +1,20 @@
 # ninja log v6
 404	4296	8198815023063317	CMakeFiles/SpotifyTrackSearchGUI.dir/tampilan/RuntimeChart.cpp.obj	7f79cbf850abddc6
-6146	6762	8198815080486920	SpotifyTrackSearchGUI.exe	389955c7bdbaba76
+26	891	8199068952978465	SpotifyTrackSearchGUI.exe	389955c7bdbaba76
 429	2182	8198815023307736	CMakeFiles/SpotifyTrackSearchGUI.dir/src/Dataset.cpp.obj	ba06dc8b30ff1d24
 500	1659	8198815024026441	CMakeFiles/SpotifyTrackSearchGUI.dir/src/BinarySearch.cpp.obj	d7b75613774dea89
 455	1580	8198815023576901	CMakeFiles/SpotifyTrackSearchGUI.dir/src/LinearSearch.cpp.obj	5d3da1c3d56daea2
 530	1664	8198815024333651	CMakeFiles/SpotifyTrackSearchGUI.dir/src/Mergesort.cpp.obj	f25ce4642b478177
 349	565	8198815022516367	CMakeFiles/SpotifyTrackSearchGUI.dir/SpotifyTrackSearchGUI_autogen/mocs_compilation.cpp.obj	6a24257d4dc5d152
-18	345	8198815021478190	C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/SpotifyTrackSearchGUI_autogen/mocs_compilation.cpp	fe9e4403a1912efc
-18	345	8198815021478190	C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/SpotifyTrackSearchGUI_autogen/timestamp	fe9e4403a1912efc
+136	496	8199068675662458	C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/SpotifyTrackSearchGUI_autogen/mocs_compilation.cpp	fe9e4403a1912efc
+136	496	8199068675662458	C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/SpotifyTrackSearchGUI_autogen/timestamp	fe9e4403a1912efc
 362	4053	8198815022650124	CMakeFiles/SpotifyTrackSearchGUI.dir/tampilan/main.cpp.obj	8a9d81d57f155375
-18	345	8198815021478190	SpotifyTrackSearchGUI_autogen/mocs_compilation.cpp	fe9e4403a1912efc
-375	6145	8198815022779220	CMakeFiles/SpotifyTrackSearchGUI.dir/tampilan/MainWindow.cpp.obj	5f338e9e4c13ffb6
-18	345	8198815021478190	SpotifyTrackSearchGUI_autogen/timestamp	fe9e4403a1912efc
+136	496	8199068675662458	SpotifyTrackSearchGUI_autogen/mocs_compilation.cpp	fe9e4403a1912efc
+498	16172	8199068679274686	CMakeFiles/SpotifyTrackSearchGUI.dir/tampilan/MainWindow.cpp.obj	5f338e9e4c13ffb6
+136	496	8199068675662458	SpotifyTrackSearchGUI_autogen/timestamp	fe9e4403a1912efc
+33	334	8199071124933667	SpotifyTrackSearchGUI_autogen/timestamp	fe9e4403a1912efc
+33	334	8199071124933667	SpotifyTrackSearchGUI_autogen/mocs_compilation.cpp	fe9e4403a1912efc
+33	334	8199071124933667	C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/SpotifyTrackSearchGUI_autogen/timestamp	fe9e4403a1912efc
+33	334	8199071124933667	C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/SpotifyTrackSearchGUI_autogen/mocs_compilation.cpp	fe9e4403a1912efc
+336	4504	8199071127961355	CMakeFiles/SpotifyTrackSearchGUI.dir/tampilan/MainWindow.cpp.obj	5f338e9e4c13ffb6
+4504	4856	8199071169642315	SpotifyTrackSearchGUI.exe	389955c7bdbaba76

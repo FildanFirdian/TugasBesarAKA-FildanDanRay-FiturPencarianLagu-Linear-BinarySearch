@@ -323,7 +323,12 @@ void MainWindow::buildUi() {
     benchmarkTable_->setEditTriggers(QAbstractItemView::NoEditTriggers);
     benchmarkTable_->setSelectionBehavior(QAbstractItemView::SelectRows);
     benchmarkTable_->setAlternatingRowColors(true);
-    benchmarkTable_->setMinimumHeight(210);
+    benchmarkTable_->setFixedHeight(
+        benchmarkTable_->horizontalHeader()->sizeHint().height()
+        + benchmarkTable_->verticalHeader()->defaultSectionSize() * 6
+        + 2
+    );
+    benchmarkTable_->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
     tableLayout->addWidget(benchmarkTable_);
     benchmarkLayout->addWidget(tableCard, 3);
 
@@ -496,18 +501,13 @@ void MainWindow::applyStyle() {
 }
 
 void MainWindow::loadDefaultDataset() {
-    const QStringList candidates = {
-        QDir::current().filePath("dataset/dataset.csv"),
-        QCoreApplication::applicationDirPath() + "/../../dataset/dataset.csv",
-        QCoreApplication::applicationDirPath() + "/../dataset/dataset.csv"
-    };
+    QString datasetPath = QDir::current().filePath(
+        "dataset/dataset.csv"
+    );
 
-    QString datasetPath;
-    for (const QString &candidate : candidates) {
-        if (QFileInfo::exists(candidate)) {
-            datasetPath = candidate;
-            break;
-        }
+    if (!QFileInfo::exists(datasetPath)) {
+        datasetPath = QCoreApplication::applicationDirPath()
+            + "/../dataset/dataset.csv";
     }
 
     if (QFileInfo::exists(datasetPath)) {
