@@ -1,11 +1,15 @@
 # Pencarian Lagu pada Dataset Spotify Menggunakan Algoritma Linear Search dan Binary Search
 
+---
+
 ## Anggota Kelompok
 
-| Nama Lengkap | NIM |
-| ----- | ----- |
-| Ray Prastyo Andhyka Putra | 103022530027 |
-| Fildan Firdian Syahputra | 103022500051 |
+| Nama Lengkap | NIM | Pembagian Tugas |
+| :--- | :--- | :--- |
+| Ray Prastyo Andhyka Putra | 103022530027 | Linear Search & README |
+| Fildan Firdian Syahputra | 103022500051 | Merge Sort & Binary Search |
+
+---
 
 ## Deskripsi Studi Kasus
 
@@ -14,6 +18,8 @@ Studi kasus yang dipilih adalah fitur pencarian lagu pada aplikasi musik menggun
 Permasalahan yang diangkat adalah bagaimana pengguna dapat menemukan lagu yang ingin dicari secara cepat dan tepat di antara banyaknya data lagu yang tersedia. Apabila jumlah data lagu semakin besar, proses pencarian dapat membutuhkan waktu lebih lama, terutama jika aplikasi harus memeriksa data satu per satu.
 
 Oleh karena itu, dibangun sebuah aplikasi desktop sederhana yang menyediakan dua metode pencarian, yaitu **Linear Search** dan **Binary Search**. Pengguna dapat memilih metode pencarian melalui aplikasi untuk mengetahui perbedaan waktu eksekusi (`µs`) dan jumlah perbandingan (langkah pencarian) dari masing-masing algoritma.
+
+---
 
 ## Deskripsi Algoritma yang Dipilih
 
@@ -48,6 +54,8 @@ Cara kerjanya:
 
 * **Alasan Pemilihan:** Kedua algoritma pencarian memiliki karakteristik yang berbeda sehingga cocok untuk dibandingkan. Linear Search bekerja langsung tanpa *sorting*, Binary Search melakukan pencarian dengan lebih sedikit perbandingan setelah data terurut, dan Merge Sort dipilih untuk menyiapkan data bagi Binary Search karena memiliki kompleksitas waktu yang konsisten.
 
+---
+
 ## Instalasi dan Cara Menjalankan Aplikasi
 
 ### Persyaratan Sistem
@@ -68,6 +76,9 @@ project/
 │   └── dataset.csv
 ├── results/
 │   └── benchmark.csv
+├── Screenshot/
+│   ├── Benchmark.png
+│   └── PencarianLagu.png
 ├── src/
 │   ├── Benchmark.cpp / .h
 │   ├── BinarySearch.cpp / .h
@@ -99,13 +110,13 @@ Buka terminal pada folder proyek, lalu jalankan perintah berikut:
 
 1. **Atur PATH** agar aplikasi dapat menemukan library Qt dan MinGW:
 
-   ```bat
+   ```bash
    set "PATH=C:\Qt\6.12.1\mingw_64\bin;C:\Qt\Tools\mingw1510_64\bin;%PATH%"
    ```
 
 2. **Jalankan aplikasi:**
 
-   ```bat
+   ```bash
    tampilan\build\SpotifyTrackSearchGUI.exe
    ```
 
@@ -125,47 +136,48 @@ Buka terminal pada folder proyek, lalu jalankan perintah berikut:
   4. Hasil pengujian akan ditampilkan pada tabel dan divisualisasikan pada bagian grafik.
   5. Hasil benchmark otomatis disimpan di `results/benchmark.csv`, dan grafik dapat diekspor dalam format PNG.
 
+---
+
 ## Screenshot Aplikasi
 
 ### 1. Tampilan Pencarian Lagu
 
-![Tampilan Pencarian Lagu](./images/Screenshot%202026-12-25%20184848.png)
-
-*(Pastikan path di atas sesuai dengan lokasi file gambar di repositorimu)*
+![Tampilan Pencarian Lagu](./Screenshot/PencarianLagu.png)
 
 Tampilan utama aplikasi menyediakan fitur pencarian lagu, tempat pengguna dapat memasukkan judul lagu dan memilih algoritma pencarian. Status di bagian atas menunjukkan apakah file CSV berhasil dimuat. Hasil pencarian menampilkan informasi judul lagu, album, artis, jumlah perbandingan, serta waktu eksekusi algoritma (contoh pada gambar: mencari lagu `"Moon"` dengan Linear Search membutuhkan `23.411` perbandingan dan waktu `878.200 µs`).
 
 ### 2. Tampilan Benchmark & Grafik
 
-![Tampilan Benchmark dan Grafik](./images/Screenshot%202026-12-25%20185724.png)
-
-*(Pastikan path di atas sesuai dengan lokasi file gambar di repositorimu)*
+![Tampilan Benchmark](./Screenshot/Benchmark.png)
 
 Halaman benchmark digunakan untuk menguji performa Linear Search dan Binary Search pada beberapa ukuran dataset. Hasil pengujian ditampilkan dalam bentuk tabel yang mencakup jumlah perbandingan, waktu *sorting*, waktu pencarian, serta total waktu (*sorting* + 1 kali pencarian).
 
+---
+
 ## Grafik Perbandingan Running Time
 
-*(Pastikan ketiga gambar grafik hasil ekspor PNG sudah diletakkan di folder yang sesuai)*
+*(Tambahkan file PNG hasil ekspor grafik ke folder `Screenshot/` lalu sesuaikan nama filenya di bawah ini)*
 
 ### Best Case
-
-![Grafik Running Time - Best Case](./images/grafik_best_case.png)
+![Grafik Best Case](./Screenshot/GrafikBestCase.png)
 
 ### Average Case
-
-![Grafik Running Time - Average Case](./images/grafik_average_case.png)
+![Grafik Average Case](./Screenshot/GrafikAverageCase.png)
 
 ### Worst Case
+![Grafik Worst Case](./Screenshot/GrafikWorstCase.png)
 
-![Grafik Running Time - Worst Case](./images/grafik_worst_case.png)
+---
 
 ## Tabel Kelas Kompleksitas Algoritma
 
 | Algoritma | Best Case | Average Case | Worst Case | Space Complexity | Prasyarat Data |
-| ----- | ----- | ----- | ----- | ----- | ----- |
+| :--- | :--- | :--- | :--- | :--- | :--- |
 | **Linear Search** | $O(1)$ | $O(n)$ | $O(n)$ | $O(1)$ | Tidak perlu terurut |
 | **Binary Search** | $O(1)$ | $O(\log n)$ | $O(\log n)$ | $O(1)$ *(iteratif)* | Harus terurut |
 | **Merge Sort** *(pendukung)* | $O(n \log n)$ | $O(n \log n)$ | $O(n \log n)$ | $O(n)$ | — |
+
+---
 
 ## Analisis Perbandingan Algoritma
 
@@ -177,6 +189,8 @@ Halaman benchmark digunakan untuk menguji performa Linear Search dan Binary Sear
 2. **Trade-off Waktu Sorting (Merge Sort)**
    * Meskipun waktu pencarian Binary Search jauh lebih cepat, proses persiapan datanya menggunakan Merge Sort membutuhkan waktu tambahan yang cukup besar (dari tabel pengujian terlihat waktu *sorting* sebesar `25402.200 µs` untuk $n = 5.000$ dan `57383.100 µs` untuk $n = 10.000$).
    * Oleh karena itu, **Linear Search** lebih efisien jika hanya dilakukan **satu kali pencarian** pada data yang belum terurut. Sebaliknya, **Binary Search** jauh lebih unggul untuk aplikasi musik di dunia nyata karena proses *sorting* cukup dilakukan sekali di awal, sementara pencarian lagu akan dilakukan berulang kali oleh pengguna.
+
+---
 
 ## Referensi
 
