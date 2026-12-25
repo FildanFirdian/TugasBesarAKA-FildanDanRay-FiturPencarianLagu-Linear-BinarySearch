@@ -1,0 +1,5 @@
+C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/CMakeFiles/SpotifyTrackSearchGUI.dir
+C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/CMakeFiles/edit_cache.dir
+C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/CMakeFiles/SpotifyTrackSearchGUI_autogen_timestamp_deps.dir
+C:/Users/Nameru/Documents/KULIAH/PELAJARAN/SEMESTER 3/Tubes-AKA/TugasBesarAKA-FiturPencarianLagu-Linear-BinarySearch/tampilan/build/CMakeFiles/SpotifyTrackSearchGUI_autogen.dir

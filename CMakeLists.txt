@@ -15,11 +15,11 @@ find_package(Qt6 REQUIRED COMPONENTS Widgets)
 qt_standard_project_setup()
 
 qt_add_executable(SpotifyTrackSearchGUI
-    gui/main.cpp
-    gui/MainWindow.h
-    gui/MainWindow.cpp
-    gui/RuntimeChart.h
-    gui/RuntimeChart.cpp
+    tampilan/main.cpp
+    tampilan/MainWindow.h
+    tampilan/MainWindow.cpp
+    tampilan/RuntimeChart.h
+    tampilan/RuntimeChart.cpp
 
     src/Song.h
     src/Dataset.h
@@ -36,7 +36,7 @@ qt_add_executable(SpotifyTrackSearchGUI
 
 target_include_directories(SpotifyTrackSearchGUI PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/include
-    ${CMAKE_CURRENT_SOURCE_DIR}/gui
+    ${CMAKE_CURRENT_SOURCE_DIR}/tampilan
     ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
 
