@@ -159,13 +159,13 @@ Halaman benchmark digunakan untuk menguji performa Linear Search dan Binary Sear
 *(Tambahkan file PNG hasil ekspor grafik ke folder `Screenshot/` lalu sesuaikan nama filenya di bawah ini)*
 
 ### Best Case
-![Grafik Best Case](./Screenshot/GrafikBestCase.png)
+![Grafik Best Case](./Screenshot/BestCase.png)
 
 ### Average Case
-![Grafik Average Case](./Screenshot/GrafikAverageCase.png)
+![Grafik Average Case](./Screenshot/AverageCase.png)
 
 ### Worst Case
-![Grafik Worst Case](./Screenshot/GrafikWorstCase.png)
+![Grafik Worst Case](./Screenshot/WorstCase.png)
 
 ---
 
